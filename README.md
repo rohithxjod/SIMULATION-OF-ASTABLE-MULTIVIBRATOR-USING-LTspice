@@ -164,7 +164,7 @@ The LTspice waveform viewer displays a continuous square wave at the output term
 
 The output alternates between HIGH and LOW voltage levels. The capacitor voltage exhibits an exponential charging and discharging waveform between approximately one-third and two-thirds of the supply voltage.
 
-**Insert the following screenshots:**
+
 
    [<img width="1918" height="913" alt="image" src="https://github.com/user-attachments/assets/60c292e4-9011-4eff-bfb3-51d5729fd6be" />](https://github.com/dhanush3906/-SIMULATION-OF-ASTABLE-MULTIVIBRATOR-USING-LTspice/tree/main)
 
